@@ -1,0 +1,18 @@
+[project]
+name = "python-test3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.5.3",
+    "langchain-openai>=1.8.8",
+    "langgraph>=1.3.1",
+    "langgraph-cli[inmem]>=0.5.1",
+    "rich>=15.0.0",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
